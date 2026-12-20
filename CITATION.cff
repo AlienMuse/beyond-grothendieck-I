@@ -1,0 +1,30 @@
+cff-version: 1.2.0
+message: "If you use this paper, please cite it as below."
+title: "Beyond Grothendieck I. The generation of mathematical language: from structure to generativity"
+version: "1.0.0"
+date-released: "2026-12-20"
+doi: "10.5281/zenodo.25453319"
+license: CC-BY-4.0
+repository-code: "https://github.com/AlienMuse/beyond-grothendieck-I"
+authors:
+  - family-names: Liu
+    given-names: Vincent
+    orcid: "https://orcid.org/0009-0000-8718-222X"
+    affiliation: WiseMotif.ai
+keywords: [conservative extensions, implicational theories, closure operators, meet-irreducible models, generative invariants, mathematical discovery]
+identifiers:
+  - type: doi
+    value: "10.5281/zenodo.25453319"
+    description: the paper
+preferred-citation:
+  type: article
+  title: "Beyond Grothendieck I. The generation of mathematical language: from structure to generativity"
+  authors:
+    - family-names: Liu
+      given-names: Vincent
+      orcid: "https://orcid.org/0009-0000-8718-222X"
+      affiliation: WiseMotif.ai
+  year: 2026
+  doi: "10.5281/zenodo.25453319"
+  publisher:
+    name: Zenodo
